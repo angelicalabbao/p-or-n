@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Number Checker</title>
+</head>
+<body>
+    <h2>Positive or Negative</h2>
+
+    <script>
+        let number = Number(prompt("Enter a number:"));
+
+        if (number > 0) {
+            alert("Positive Number");
+        }
+        else if (number < 0) {
+            alert("Negative Number");
+        }
+        else {
+            alert("Zero");
+        }
+    </script>
+</body>
+</html>
